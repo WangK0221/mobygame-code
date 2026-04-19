@@ -1,0 +1,14 @@
+// Copyright (C) RenZhai.2023.All Rights Reserved.
+
+using UnrealBuildTool;
+using System.Collections.Generic;
+
+public class MobyGameTarget : TargetRules
+{ 
+    public MobyGameTarget(TargetInfo Target) : base(Target)
+	{
+		Type = TargetType.Game;
+		DefaultBuildSettings = BuildSettingsVersion.V2;
+		ExtraModuleNames.Add("MobyGame");
+    }
+}

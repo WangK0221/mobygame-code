@@ -1,0 +1,33 @@
+# IDE and local tooling
+.vs/
+.idea/
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.ipch
+
+# Unreal generated and cached data
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Content/
+/User/
+/MobyGame.sln
+
+# Project plugin generated and asset data
+/Plugins/*/Binaries/
+/Plugins/*/DerivedDataCache/
+/Plugins/*/Intermediate/
+/Plugins/*/Saved/
+/Plugins/*/Content/
+
+# Local scratch files
+/Server/sss.vbs
+Thumbs.db
+.DS_Store

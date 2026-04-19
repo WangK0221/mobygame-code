@@ -1,0 +1,27 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0",
+  "FriendlyName": "SimpleFilmstrip",
+  "Description": "Support multi-platform slide show scheme",
+  "Category": "RenZhai",
+  "CreatedBy": "Other Courses",
+  "CreatedByURL": "http://renzhai.net/",
+  "DocsURL": "https://zhuanlan.zhihu.com/p/372346306",
+  "MarketplaceURL": "https://renzhai.net/390.html",
+  "SupportURL": "https://www.aboutcg.org/courseDetails/1228/introduce",
+  "CanContainContent": true,
+  "IsBetaVersion": true,
+  "IsExperimentalVersion": false,
+  "Installed": true,
+  "Modules": [
+    {
+      "Name": "SimpleFilmstrip",
+      "Type": "Runtime",
+      "LoadingPhase": "Default",
+      "WhitelistPlatforms": [
+        "Win64"
+      ]
+    }
+  ]
+}

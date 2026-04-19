@@ -1,0 +1,30 @@
+// Copyright (C) RenZhai.2023.All Rights Reserved.
+
+#pragma once
+
+#include "CoreMinimal.h"
+#include "../Core/UI_CD.h"
+#include "UI_BuffSlot.generated.h"
+
+/**
+ * 
+ */
+UCLASS()
+class MOBYGAME_API UUI_BuffSlot : public UUI_CD
+{
+	GENERATED_BODY()
+	
+public:
+	UUI_BuffSlot();
+
+	virtual void NativeConstruct() override;
+
+	void UpdateCD(int32 InSlotID,float InMaxCD);
+	//Tick
+	virtual void NativeTick(const FGeometry& MyGeometry, float InDeltaTime) override;
+
+	void SetCurrentBuffCD(float InCD);
+
+private:
+	float CurrentBuffCD;
+};

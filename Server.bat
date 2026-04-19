@@ -1,0 +1,1 @@
+Windows_DS\MobyGame\Binaries\Win64\MobyGameServer-Win64-DebugGame.exe -log

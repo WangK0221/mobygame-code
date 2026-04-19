@@ -1,0 +1,100 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "{99A500ED-4EA5-ED17-32B3-0AA430FD0E3E}",
+	"Category": "",
+	"Description": "",
+	"Modules": [
+		{
+			"Name": "MobyGame",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine",
+				"AIModule",
+				"UMG"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "SimpleThread",
+			"Enabled": true,
+			"MarketplaceURL": "com.epicgames.launcher://ue/marketplace/content/f842694afc354d25b1c3cb3a5397bd9d"
+		},
+		{
+			"Name": "SimpleNetChannel",
+			"Enabled": true,
+			"MarketplaceURL": "https://renzhai.net/361.html"
+		},
+		{
+			"Name": "SimpleDrawText",
+			"Enabled": true,
+			"MarketplaceURL": "https://renzhai.net/150.html"
+		},
+		{
+			"Name": "SimpleTextureHelper",
+			"Enabled": true,
+			"MarketplaceURL": "https://renzhai.net/390.html"
+		},
+		{
+			"Name": "SimpleHTTP",
+			"Enabled": true,
+			"MarketplaceURL": "https://www.aboutcg.org/courseDetails/764/introduce"
+		},
+		{
+			"Name": "SimpleScreenMove",
+			"Enabled": true,
+			"MarketplaceURL": "https://www.aboutcg.org/courseDetails/354/introduce"
+		},
+		{
+			"Name": "MobaCommon",
+			"Enabled": true
+		},
+		{
+			"Name": "SimplePopup",
+			"Enabled": true,
+			"MarketplaceURL": "https://renzhai.net/518.html"
+		},
+		{
+			"Name": "SimpleRuntimeGamePrinting",
+			"Enabled": true
+		},
+		{
+			"Name": "SimpleFileHelper",
+			"Enabled": true
+		},
+		{
+			"Name": "SimpleActorBrowsing",
+			"Enabled": true
+		},
+		{
+			"Name": "SimpleFilmstript",
+			"Enabled": false,
+			"MarketplaceURL": "https://renzhai.net/390.html"
+		},
+		{
+			"Name": "ChaosClothEditor",
+			"Enabled": false
+		},
+		{
+			"Name": "ChaosCloth",
+			"Enabled": false
+		},
+		{
+			"Name": "ChaosUserDataPT",
+			"Enabled": false
+		},
+		{
+			"Name": "ChaosEditor",
+			"Enabled": false
+		},
+		{
+			"Name": "ChaosNiagara",
+			"Enabled": false
+		},
+		{
+			"Name": "ChaosSolverPlugin",
+			"Enabled": false
+		}
+	]
+}
